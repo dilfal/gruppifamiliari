@@ -1,6 +1,6 @@
 /* Service worker: precache dell'app e uso offline.
    Per pubblicare una nuova versione dei contenuti, cambia VERSIONE. */
-const VERSIONE = "accanto-a-te-595b672e51";
+const VERSIONE = "accanto-a-te-b166423fa9";
 const FILE = [
   "./",
   "index.html",
